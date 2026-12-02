@@ -20,9 +20,10 @@ Open the published workbook and switch between the two dashboard tabs. [Cultivat
 | File or folder | Contents |
 | --- | --- |
 | [Packaged Tableau workbook](Cultivating%20Change%20-%20Group%207.twbx) | Two dashboards and their embedded data extracts |
+| [Analysis](Analysis/) | [Arable-land notebook](Analysis/arable_hidden_effects.ipynb) with exploratory plots and GDP-adjusted comparisons |
 | [Finals Prep flow](Flows/GRP7_Finals_Flow.tflx) | Final data preparation and all nine CSV output steps |
 | [Dataset](Dataset/) | Six raw indicator CSVs and the World Bank country metadata CSV |
-| [Docs](Docs/) | Finals & Prelims Documentation |
+| [Docs](Docs/) | [Final report and presentation](Docs/Finals/) and [preliminary project documentation](Docs/Prelims/) |
 | [Output](Output/) | Cleaned annual data, economy averages, and visualization-ready CSVs |
 
 ## Open or reproduce the project
@@ -43,6 +44,19 @@ Open the published workbook and switch between the two dashboard tabs. [Cultivat
 | `Output/Finals/Correlation_Heatmap.csv` | 21 | Lower-triangle Pearson correlations, including the diagonal, across the six indicator means |
 | `Output/Finals/Agriculture_PoU_Changes.csv` | 149 | Matched changes in agriculture's GDP share and undernourishment from 2001 to 2023 |
 | `Output/Finals/Agriculture_PoU_Change_Summary.csv` | 6 | Counts by direction of the two endpoint changes |
+
+## Run the arable-land notebook
+
+The notebook uses 2001–2023 economy averages to explore how arable land relates to undernourishment and cereal yield, including comparisons that account for GDP per capita.
+
+1. For a local run, install Jupyter and the notebook's Python dependencies.
+
+   ```bash
+   python -m pip install jupyter numpy pandas matplotlib seaborn scipy statsmodels scikit-learn
+   ```
+
+2. Open [arable_hidden_effects.ipynb](Analysis/arable_hidden_effects.ipynb) and point `DATA_PATH` in the first code cell to [AVG_Per_Country.csv](Output/AVG_Per_Country.csv). Use `../Output/AVG_Per_Country.csv` if the kernel is running from `Analysis/`, or `Output/AVG_Per_Country.csv` if it is running from the repository root. In Google Colab, upload the CSV to `/content/sample_data/` to use the saved path.
+3. Run the cells in order. Section 7 contains the GDP-adjusted plots, and Section 8 reports the regression results.
 
 ## Data and interpretation
 

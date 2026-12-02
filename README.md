@@ -22,6 +22,7 @@ Open the published workbook and switch between the two dashboard tabs. [Cultivat
 | [Packaged Tableau workbook](Cultivating%20Change%20-%20Group%207.twbx) | Two dashboards and their embedded data extracts |
 | [Finals Prep flow](Flows/GRP7_Finals_Flow.tflx) | Final data preparation and all nine CSV output steps |
 | [Dataset](Dataset/) | Six raw indicator CSVs and the World Bank country metadata CSV |
+| [Docs](Docs/) | Finals & Prelims Documentation |
 | [Output](Output/) | Cleaned annual data, economy averages, and visualization-ready CSVs |
 
 ## Open or reproduce the project

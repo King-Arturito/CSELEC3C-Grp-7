@@ -1,0 +1,804 @@
+﻿Paired Economies,Pearson r,Indicator,Indicator Value,Indicator Code,Indicator Description,Indicator Unit,Indicator Order,PoU (%),Year,Country Name,Country Code,Region,Income Group
+164,-0.054864712,Arable land,12.029498796,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,28.1,2023,Afghanistan,AFG,Middle East & North Africa,Low income
+163,-0.413875059,GDP per capita,413.757894705,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,28.1,2023,Afghanistan,AFG,Middle East & North Africa,Low income
+159,-0.372155285,Cereal yield,2303,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,28.1,2023,Afghanistan,AFG,Middle East & North Africa,Low income
+161,0.631867318,Agricultural employment,51.291326456,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,28.1,2023,Afghanistan,AFG,Middle East & North Africa,Low income
+156,0.553311964,Agriculture GDP share,34.743247145,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,28.1,2023,Afghanistan,AFG,Middle East & North Africa,Low income
+164,-0.054864712,Arable land,4.319403225,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,22.5,2023,Angola,AGO,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,2885.513491308,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,22.5,2023,Angola,AGO,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1061.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,22.5,2023,Angola,AGO,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,52.406628580,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,22.5,2023,Angola,AGO,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,20.909336943,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,22.5,2023,Angola,AGO,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,21.558394161,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.4,2023,Albania,ALB,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,9740.702341463,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.4,2023,Albania,ALB,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,5169.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.4,2023,Albania,ALB,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,32.038582581,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.4,2023,Albania,ALB,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,16.274238831,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.4,2023,Albania,ALB,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,0.709433962,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,United Arab Emirates,ARE,Middle East & North Africa,High income
+163,-0.413875059,GDP per capita,49850.694508208,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,United Arab Emirates,ARE,Middle East & North Africa,High income
+159,-0.372155285,Cereal yield,23306.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,United Arab Emirates,ARE,Middle East & North Africa,High income
+161,0.631867318,Agricultural employment,1.516139328,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,United Arab Emirates,ARE,Middle East & North Africa,High income
+156,0.553311964,Agriculture GDP share,0.764071418,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,United Arab Emirates,ARE,Middle East & North Africa,High income
+164,-0.054864712,Arable land,14.757734014,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3.4,2023,Argentina,ARG,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,14261.846566795,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3.4,2023,Argentina,ARG,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,3992.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,3.4,2023,Argentina,ARG,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,7.365229998,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,3.4,2023,Argentina,ARG,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,5.846778604,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,3.4,2023,Argentina,ARG,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,15.659885445,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Armenia,ARM,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,8159.087209680,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Armenia,ARM,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,2369.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Armenia,ARM,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,28.066615448,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Armenia,ARM,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,8.102237992,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Armenia,ARM,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,4.028808843,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Australia,AUS,East Asia & Pacific,High income
+163,-0.413875059,GDP per capita,65058.377314667,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Australia,AUS,East Asia & Pacific,High income
+159,-0.372155285,Cereal yield,2690.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Australia,AUS,East Asia & Pacific,High income
+161,0.631867318,Agricultural employment,2.149748020,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Australia,AUS,East Asia & Pacific,High income
+156,0.553311964,Agriculture GDP share,2.571698319,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Australia,AUS,East Asia & Pacific,High income
+164,-0.054864712,Arable land,16.017712070,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Austria,AUT,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,56579.504175468,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Austria,AUT,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,7051,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Austria,AUT,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,3.117193714,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Austria,AUT,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.241761720,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Austria,AUT,Europe & Central Asia,High income
+164,-0.054864712,Arable land,25.307924985,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Azerbaijan,AZE,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,7133.028380483,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Azerbaijan,AZE,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,3368.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Azerbaijan,AZE,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,35.138558381,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Azerbaijan,AZE,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,5.510588946,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Azerbaijan,AZE,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,28.305686365,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Belgium,BEL,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,55244.68145811,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Belgium,BEL,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,8485.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Belgium,BEL,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,1.085494555,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Belgium,BEL,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,0.775221748,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Belgium,BEL,Europe & Central Asia,High income
+164,-0.054864712,Arable land,31.446898723,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,14.3,2023,Benin,BEN,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,1394.177847218,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,14.3,2023,Benin,BEN,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1126.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,14.3,2023,Benin,BEN,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,41.857067479,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,14.3,2023,Benin,BEN,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,25.401972367,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,14.3,2023,Benin,BEN,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,28.901274488,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,13.1,2023,Burkina Faso,BFA,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,873.198061670,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,13.1,2023,Burkina Faso,BFA,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,1221.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,13.1,2023,Burkina Faso,BFA,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,52.697436103,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,13.1,2023,Burkina Faso,BFA,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,19.010845015,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,13.1,2023,Burkina Faso,BFA,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,60.627788891,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,10.4,2023,Bangladesh,BGD,South Asia,Lower middle income
+163,-0.413875059,GDP per capita,2551.017738273,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,10.4,2023,Bangladesh,BGD,South Asia,Lower middle income
+159,-0.372155285,Cereal yield,5320.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,10.4,2023,Bangladesh,BGD,South Asia,Lower middle income
+161,0.631867318,Agricultural employment,45.366339371,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,10.4,2023,Bangladesh,BGD,South Asia,Lower middle income
+156,0.553311964,Agriculture GDP share,11.003690021,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,10.4,2023,Bangladesh,BGD,South Asia,Lower middle income
+164,-0.054864712,Arable land,32.116341194,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Bulgaria,BGR,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,15854.019289377,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Bulgaria,BGR,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,5223.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Bulgaria,BGR,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,6.245148924,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Bulgaria,BGR,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.522447317,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Bulgaria,BGR,Europe & Central Asia,High income
+164,-0.054864712,Arable land,7.2265625,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,8663.023264586,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,5529.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,17.572549119,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,4.653222306,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,27.429883291,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Belarus,BLR,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,7896.753882956,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Belarus,BLR,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,3437.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Belarus,BLR,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,10.112184802,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Belarus,BLR,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,7.248599571,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Belarus,BLR,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,4.384042087,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,7,2023,Belize,BLZ,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,7424.758213210,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,7,2023,Belize,BLZ,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,3857.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,7,2023,Belize,BLZ,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,16.836670365,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,7,2023,Belize,BLZ,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,8.137116342,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,7,2023,Belize,BLZ,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,5.134835780,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,21.8,2023,Bolivia,BOL,Latin America & Caribbean,Lower middle income
+163,-0.413875059,GDP per capita,4274.708205476,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,21.8,2023,Bolivia,BOL,Latin America & Caribbean,Lower middle income
+159,-0.372155285,Cereal yield,1980,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,21.8,2023,Bolivia,BOL,Latin America & Caribbean,Lower middle income
+161,0.631867318,Agricultural employment,25.078904820,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,21.8,2023,Bolivia,BOL,Latin America & Caribbean,Lower middle income
+156,0.553311964,Agriculture GDP share,9.310980098,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,21.8,2023,Bolivia,BOL,Latin America & Caribbean,Lower middle income
+164,-0.054864712,Arable land,6.657222779,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Brazil,BRA,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,10377.589279256,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Brazil,BRA,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,5336.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Brazil,BRA,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,8.202818339,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Brazil,BRA,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,6.023060235,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Brazil,BRA,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,16.279069767,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,4.4,2023,Barbados,BRB,Latin America & Caribbean,High income
+163,-0.413875059,GDP per capita,25583.872230251,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,4.4,2023,Barbados,BRB,Latin America & Caribbean,High income
+159,-0.372155285,Cereal yield,2796.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,4.4,2023,Barbados,BRB,Latin America & Caribbean,High income
+161,0.631867318,Agricultural employment,1.369698511,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,4.4,2023,Barbados,BRB,Latin America & Caribbean,High income
+156,0.553311964,Agriculture GDP share,1.652415195,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,4.4,2023,Barbados,BRB,Latin America & Caribbean,High income
+164,-0.054864712,Arable land,0.458772255,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,24,2023,Botswana,BWA,Sub-Saharan Africa,Upper middle income
+163,-0.413875059,GDP per capita,7827.300279607,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,24,2023,Botswana,BWA,Sub-Saharan Africa,Upper middle income
+159,-0.372155285,Cereal yield,870.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,24,2023,Botswana,BWA,Sub-Saharan Africa,Upper middle income
+161,0.631867318,Agricultural employment,17.998880085,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,24,2023,Botswana,BWA,Sub-Saharan Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,1.676518166,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,24,2023,Botswana,BWA,Sub-Saharan Africa,Upper middle income
+164,-0.054864712,Arable land,2.889338342,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,29.8,2023,Central African Republic,CAF,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,495.978897289,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,29.8,2023,Central African Republic,CAF,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,878.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,29.8,2023,Central African Republic,CAF,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,65.870377914,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,29.8,2023,Central African Republic,CAF,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,28.611055524,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,29.8,2023,Central African Republic,CAF,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,4.340915039,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Canada,CAN,North America,High income
+163,-0.413875059,GDP per capita,54847.537011265,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Canada,CAN,North America,High income
+159,-0.372155285,Cereal yield,3694.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Canada,CAN,North America,High income
+161,0.631867318,Agricultural employment,1.271543036,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Canada,CAN,North America,High income
+164,-0.054864712,Arable land,10.033526004,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Switzerland,CHE,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,104449.75451772,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Switzerland,CHE,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,5706,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Switzerland,CHE,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,2.241920247,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Switzerland,CHE,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,0.609392603,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Switzerland,CHE,Europe & Central Asia,High income
+164,-0.054864712,Arable land,1.893968868,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Chile,CHL,Latin America & Caribbean,High income
+163,-0.413875059,GDP per capita,17081.518074005,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Chile,CHL,Latin America & Caribbean,High income
+159,-0.372155285,Cereal yield,6382.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Chile,CHL,Latin America & Caribbean,High income
+161,0.631867318,Agricultural employment,6.208365942,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Chile,CHL,Latin America & Caribbean,High income
+156,0.553311964,Agriculture GDP share,3.390831523,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Chile,CHL,Latin America & Caribbean,High income
+164,-0.054864712,Arable land,11.549283623,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,China,CHN,East Asia & Pacific,Upper middle income
+163,-0.413875059,GDP per capita,12951.178239704,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,China,CHN,East Asia & Pacific,Upper middle income
+159,-0.372155285,Cereal yield,6418.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,China,CHN,East Asia & Pacific,Upper middle income
+161,0.631867318,Agricultural employment,22.800877204,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,China,CHN,East Asia & Pacific,Upper middle income
+156,0.553311964,Agriculture GDP share,6.889519411,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,China,CHN,East Asia & Pacific,Upper middle income
+164,-0.054864712,Arable land,15.103804088,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,11.1,2023,Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,2591.965904812,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,11.1,2023,Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,2397.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,11.1,2023,Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,47.077357800,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,11.1,2023,Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,15.944257844,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,11.1,2023,Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,13.115863849,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,4.8,2023,Cameroon,CMR,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,1720.475101545,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,4.8,2023,Cameroon,CMR,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1770.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,4.8,2023,Cameroon,CMR,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,42.903326679,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,4.8,2023,Cameroon,CMR,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,17.099637277,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,4.8,2023,Cameroon,CMR,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,6.571475618,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,38.5,2023,"Congo, Dem. Rep.",COD,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,660.212052390,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,38.5,2023,"Congo, Dem. Rep.",COD,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,863.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,38.5,2023,"Congo, Dem. Rep.",COD,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,59.524268872,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,38.5,2023,"Congo, Dem. Rep.",COD,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,10.377395160,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,38.5,2023,"Congo, Dem. Rep.",COD,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,1.610541728,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,26.4,2023,"Congo, Rep.",COG,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,2477.978455449,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,26.4,2023,"Congo, Rep.",COG,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,877.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,26.4,2023,"Congo, Rep.",COG,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,37.103847903,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,26.4,2023,"Congo, Rep.",COG,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,8.952115876,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,26.4,2023,"Congo, Rep.",COG,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,2.297701667,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3.9,2023,Colombia,COL,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,7012.491691378,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3.9,2023,Colombia,COL,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,4301.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,3.9,2023,Colombia,COL,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,14.396497114,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,3.9,2023,Colombia,COL,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,8.795866935,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,3.9,2023,Colombia,COL,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,34.927458356,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,15.4,2023,Comoros,COM,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,1723.894749465,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,15.4,2023,Comoros,COM,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1734.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,15.4,2023,Comoros,COM,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,34.618638094,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,15.4,2023,Comoros,COM,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,34.155113814,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,15.4,2023,Comoros,COM,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,12.406947891,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,13.5,2023,Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income
+163,-0.413875059,GDP per capita,4794.901197728,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,13.5,2023,Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income
+159,-0.372155285,Cereal yield,23,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,13.5,2023,Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income
+161,0.631867318,Agricultural employment,9.899731895,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,13.5,2023,Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,4.854838333,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,13.5,2023,Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income
+164,-0.054864712,Arable land,3.273274579,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Costa Rica,CRI,Latin America & Caribbean,High income
+163,-0.413875059,GDP per capita,17140.771430122,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Costa Rica,CRI,Latin America & Caribbean,High income
+159,-0.372155285,Cereal yield,4448.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Costa Rica,CRI,Latin America & Caribbean,High income
+161,0.631867318,Agricultural employment,13.411145157,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Costa Rica,CRI,Latin America & Caribbean,High income
+156,0.553311964,Agriculture GDP share,3.733264423,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Costa Rica,CRI,Latin America & Caribbean,High income
+164,-0.054864712,Arable land,10.592348485,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Cyprus,CYP,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,36623.70703125,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Cyprus,CYP,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,2029.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Cyprus,CYP,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,2.460778573,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Cyprus,CYP,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.154959184,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Cyprus,CYP,Europe & Central Asia,High income
+164,-0.054864712,Arable land,32.711727285,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Czechia,CZE,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,31761.594410249,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Czechia,CZE,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,6070.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Czechia,CZE,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,2.907602149,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Czechia,CZE,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.141219154,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Czechia,CZE,Europe & Central Asia,High income
+164,-0.054864712,Arable land,33.428726784,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Germany,DEU,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,54776.766823549,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Germany,DEU,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,7007.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Germany,DEU,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,1.211683902,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Germany,DEU,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,0.929156663,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Germany,DEU,Europe & Central Asia,High income
+164,-0.054864712,Arable land,0.129421915,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,12.9,2023,Djibouti,DJI,Middle East & North Africa,Lower middle income
+163,-0.413875059,GDP per capita,3381.297797107,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,12.9,2023,Djibouti,DJI,Middle East & North Africa,Lower middle income
+159,-0.372155285,Cereal yield,2034.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,12.9,2023,Djibouti,DJI,Middle East & North Africa,Lower middle income
+161,0.631867318,Agricultural employment,1.238399832,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,12.9,2023,Djibouti,DJI,Middle East & North Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,2.502022353,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,12.9,2023,Djibouti,DJI,Middle East & North Africa,Lower middle income
+164,-0.054864712,Arable land,8,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3.6,2023,Dominica,DMA,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,9912.962127667,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3.6,2023,Dominica,DMA,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,1682.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,3.6,2023,Dominica,DMA,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,12.109721707,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,3.6,2023,Dominica,DMA,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,59.125,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Denmark,DNK,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,68043.546697124,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Denmark,DNK,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,5671.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Denmark,DNK,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,2.020274412,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Denmark,DNK,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.037870570,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Denmark,DNK,Europe & Central Asia,High income
+164,-0.054864712,Arable land,20.244808812,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3.6,2023,Dominican Republic,DOM,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,10630.431743829,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3.6,2023,Dominican Republic,DOM,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,4375.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,3.6,2023,Dominican Republic,DOM,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,7.385707401,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,3.6,2023,Dominican Republic,DOM,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,4.294253040,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,3.6,2023,Dominican Republic,DOM,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,3.161974019,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Algeria,DZA,Middle East & North Africa,Upper middle income
+163,-0.413875059,GDP per capita,5370.477235078,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Algeria,DZA,Middle East & North Africa,Upper middle income
+159,-0.372155285,Cereal yield,1351.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Algeria,DZA,Middle East & North Africa,Upper middle income
+161,0.631867318,Agricultural employment,9.847864544,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Algeria,DZA,Middle East & North Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,13.369245043,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Algeria,DZA,Middle East & North Africa,Upper middle income
+164,-0.054864712,Arable land,4.139152843,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,12.1,2023,Ecuador,ECU,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,6718.144793881,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,12.1,2023,Ecuador,ECU,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,4024.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,12.1,2023,Ecuador,ECU,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,29.997810632,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,12.1,2023,Ecuador,ECU,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,8.051374684,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,12.1,2023,Ecuador,ECU,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,3.117183183,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,9.4,2023,"Egypt, Arab Rep.",EGY,Middle East & North Africa,Lower middle income
+163,-0.413875059,GDP per capita,3456.789652124,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,9.4,2023,"Egypt, Arab Rep.",EGY,Middle East & North Africa,Lower middle income
+159,-0.372155285,Cereal yield,7402.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,9.4,2023,"Egypt, Arab Rep.",EGY,Middle East & North Africa,Lower middle income
+161,0.631867318,Agricultural employment,18.288013637,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,9.4,2023,"Egypt, Arab Rep.",EGY,Middle East & North Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,10.600311165,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,9.4,2023,"Egypt, Arab Rep.",EGY,Middle East & North Africa,Lower middle income
+164,-0.054864712,Arable land,23.007434099,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Spain,ESP,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,33493.222540911,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Spain,ESP,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,2190.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Spain,ESP,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,3.497822434,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Spain,ESP,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.606223556,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Spain,ESP,Europe & Central Asia,High income
+164,-0.054864712,Arable land,16.639363445,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Estonia,EST,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,30264.006488506,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Estonia,EST,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,3409.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Estonia,EST,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,2.594255395,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Estonia,EST,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.715581259,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Estonia,EST,Europe & Central Asia,High income
+164,-0.054864712,Arable land,14.532555994,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,19.7,2023,Ethiopia,ETH,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,1055.810915931,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,19.7,2023,Ethiopia,ETH,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,2656.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,19.7,2023,Ethiopia,ETH,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,62.174508443,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,19.7,2023,Ethiopia,ETH,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,35.786480785,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,19.7,2023,Ethiopia,ETH,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,7.382550336,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Finland,FIN,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,52864.693158122,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Finland,FIN,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,3310.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Finland,FIN,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,3.616680811,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Finland,FIN,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.331092837,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Finland,FIN,Europe & Central Asia,High income
+164,-0.054864712,Arable land,4.203612479,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,6.8,2023,Fiji,FJI,East Asia & Pacific,Upper middle income
+163,-0.413875059,GDP per capita,5926.205863948,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,6.8,2023,Fiji,FJI,East Asia & Pacific,Upper middle income
+159,-0.372155285,Cereal yield,4109.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,6.8,2023,Fiji,FJI,East Asia & Pacific,Upper middle income
+161,0.631867318,Agricultural employment,36.764442879,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,6.8,2023,Fiji,FJI,East Asia & Pacific,Upper middle income
+156,0.553311964,Agriculture GDP share,12.824591015,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,6.8,2023,Fiji,FJI,East Asia & Pacific,Upper middle income
+164,-0.054864712,Arable land,31.355869747,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,France,FRA,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,44700.138417754,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,France,FRA,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,7274,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,France,FRA,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,2.505512074,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,France,FRA,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.484757963,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,France,FRA,Europe & Central Asia,High income
+164,-0.054864712,Arable land,1.261303217,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,25.3,2023,Gabon,GAB,Sub-Saharan Africa,Upper middle income
+163,-0.413875059,GDP per capita,7802.824332761,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,25.3,2023,Gabon,GAB,Sub-Saharan Africa,Upper middle income
+159,-0.372155285,Cereal yield,1587.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,25.3,2023,Gabon,GAB,Sub-Saharan Africa,Upper middle income
+161,0.631867318,Agricultural employment,29.315026155,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,25.3,2023,Gabon,GAB,Sub-Saharan Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,6.669425635,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,25.3,2023,Gabon,GAB,Sub-Saharan Africa,Upper middle income
+164,-0.054864712,Arable land,24.981158186,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,United Kingdom,GBR,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,49919.689662159,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,United Kingdom,GBR,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,7137.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,United Kingdom,GBR,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,0.876663094,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,United Kingdom,GBR,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,0.648180850,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,United Kingdom,GBR,Europe & Central Asia,High income
+164,-0.054864712,Arable land,4.374730177,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Georgia,GEO,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,8283.669606523,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Georgia,GEO,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,2568.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Georgia,GEO,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,35.633889491,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Georgia,GEO,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,6.015795081,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Georgia,GEO,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,20.699854527,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,6.3,2023,Ghana,GHA,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,2383.904104762,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,6.3,2023,Ghana,GHA,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,2687.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,6.3,2023,Ghana,GHA,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,36.007178530,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,6.3,2023,Ghana,GHA,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,20.943068786,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,6.3,2023,Ghana,GHA,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,24.418407130,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,11.4,2023,Guinea,GIN,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,1555.493758069,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,11.4,2023,Guinea,GIN,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1369.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,11.4,2023,Guinea,GIN,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,49.024203820,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,11.4,2023,Guinea,GIN,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,29.471439765,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,11.4,2023,Guinea,GIN,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,43.478260870,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,16.8,2023,"Gambia, The",GMB,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,883.024111979,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,16.8,2023,"Gambia, The",GMB,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,800.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,16.8,2023,"Gambia, The",GMB,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,29.067517242,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,16.8,2023,"Gambia, The",GMB,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,22.037586623,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,16.8,2023,"Gambia, The",GMB,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,14.065807255,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,22.1,2023,Guinea-Bissau,GNB,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,964.431832665,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,22.1,2023,Guinea-Bissau,GNB,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,1406.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,22.1,2023,Guinea-Bissau,GNB,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,62.211483012,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,22.1,2023,Guinea-Bissau,GNB,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,36.804850313,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,22.1,2023,Guinea-Bissau,GNB,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,14.438736230,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Greece,GRC,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,23343.710396456,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Greece,GRC,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,4139.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Greece,GRC,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,11.475949509,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Greece,GRC,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,3.742220179,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Greece,GRC,Europe & Central Asia,High income
+164,-0.054864712,Arable land,14.501679731,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,11.8,2023,Guatemala,GTM,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,5754.428339098,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,11.8,2023,Guatemala,GTM,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,1821.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,11.8,2023,Guatemala,GTM,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,29.807930232,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,11.8,2023,Guatemala,GTM,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,9.621908807,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,11.8,2023,Guatemala,GTM,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,0.459410817,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Guyana,GUY,Latin America & Caribbean,High income
+163,-0.413875059,GDP per capita,20473.700219062,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Guyana,GUY,Latin America & Caribbean,High income
+159,-0.372155285,Cereal yield,6028.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Guyana,GUY,Latin America & Caribbean,High income
+161,0.631867318,Agricultural employment,13.173110068,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Guyana,GUY,Latin America & Caribbean,High income
+156,0.553311964,Agriculture GDP share,9.743620709,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Guyana,GUY,Latin America & Caribbean,High income
+164,-0.054864712,Arable land,1.904761905,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3.1,2023,"Hong Kong SAR, China",HKG,East Asia & Pacific,High income
+163,-0.413875059,GDP per capita,50525.111931266,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3.1,2023,"Hong Kong SAR, China",HKG,East Asia & Pacific,High income
+159,-0.372155285,Cereal yield,2059,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,3.1,2023,"Hong Kong SAR, China",HKG,East Asia & Pacific,High income
+161,0.631867318,Agricultural employment,0.191104186,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,3.1,2023,"Hong Kong SAR, China",HKG,East Asia & Pacific,High income
+156,0.553311964,Agriculture GDP share,0.037937616,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,3.1,2023,"Hong Kong SAR, China",HKG,East Asia & Pacific,High income
+164,-0.054864712,Arable land,9.098221468,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,14.8,2023,Honduras,HND,Latin America & Caribbean,Lower middle income
+163,-0.413875059,GDP per capita,3227.457625098,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,14.8,2023,Honduras,HND,Latin America & Caribbean,Lower middle income
+159,-0.372155285,Cereal yield,1887.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,14.8,2023,Honduras,HND,Latin America & Caribbean,Lower middle income
+161,0.631867318,Agricultural employment,22.982243662,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,14.8,2023,Honduras,HND,Latin America & Caribbean,Lower middle income
+156,0.553311964,Agriculture GDP share,11.978794841,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,14.8,2023,Honduras,HND,Latin America & Caribbean,Lower middle income
+164,-0.054864712,Arable land,15.511079342,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Croatia,HRV,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,22183.498225849,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Croatia,HRV,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,5913.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Croatia,HRV,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,4.659982853,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Croatia,HRV,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.683555174,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Croatia,HRV,Europe & Central Asia,High income
+164,-0.054864712,Arable land,36.465892598,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,54.2,2023,Haiti,HTI,Latin America & Caribbean,Lower middle income
+163,-0.413875059,GDP per capita,1681.844076671,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,54.2,2023,Haiti,HTI,Latin America & Caribbean,Lower middle income
+159,-0.372155285,Cereal yield,1062.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,54.2,2023,Haiti,HTI,Latin America & Caribbean,Lower middle income
+161,0.631867318,Agricultural employment,46.674494697,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,54.2,2023,Haiti,HTI,Latin America & Caribbean,Lower middle income
+156,0.553311964,Agriculture GDP share,17.705351464,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,54.2,2023,Haiti,HTI,Latin America & Caribbean,Lower middle income
+164,-0.054864712,Arable land,45.410333114,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Hungary,HUN,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,22208.650982047,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Hungary,HUN,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,6252,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Hungary,HUN,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,4.427779800,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Hungary,HUN,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.927530804,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Hungary,HUN,Europe & Central Asia,High income
+164,-0.054864712,Arable land,9.396238727,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,6.3,2023,Indonesia,IDN,East Asia & Pacific,Upper middle income
+163,-0.413875059,GDP per capita,4876.299295984,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,6.3,2023,Indonesia,IDN,East Asia & Pacific,Upper middle income
+159,-0.372155285,Cereal yield,5828.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,6.3,2023,Indonesia,IDN,East Asia & Pacific,Upper middle income
+161,0.631867318,Agricultural employment,28.779228058,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,6.3,2023,Indonesia,IDN,East Asia & Pacific,Upper middle income
+156,0.553311964,Agriculture GDP share,12.529443187,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,6.3,2023,Indonesia,IDN,East Asia & Pacific,Upper middle income
+164,-0.054864712,Arable land,51.752057554,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,12,2023,India,IND,South Asia,Lower middle income
+163,-0.413875059,GDP per capita,2434.448263410,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,12,2023,India,IND,South Asia,Lower middle income
+159,-0.372155285,Cereal yield,3602,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,12,2023,India,IND,South Asia,Lower middle income
+161,0.631867318,Agricultural employment,43.513581125,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,12,2023,India,IND,South Asia,Lower middle income
+156,0.553311964,Agriculture GDP share,17.656538933,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,12,2023,India,IND,South Asia,Lower middle income
+164,-0.054864712,Arable land,6.372477863,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Ireland,IRL,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,106818.917130804,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Ireland,IRL,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,7062.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Ireland,IRL,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,4.632277126,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Ireland,IRL,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,0.846910710,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Ireland,IRL,Europe & Central Asia,High income
+164,-0.054864712,Arable land,9.675808937,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,6.8,2023,"Iran, Islamic Rep.",IRN,Middle East & North Africa,Upper middle income
+163,-0.413875059,GDP per capita,5049.299316428,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,6.8,2023,"Iran, Islamic Rep.",IRN,Middle East & North Africa,Upper middle income
+159,-0.372155285,Cereal yield,2420.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,6.8,2023,"Iran, Islamic Rep.",IRN,Middle East & North Africa,Upper middle income
+161,0.631867318,Agricultural employment,14.072477767,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,6.8,2023,"Iran, Islamic Rep.",IRN,Middle East & North Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,10.750872507,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,6.8,2023,"Iran, Islamic Rep.",IRN,Middle East & North Africa,Upper middle income
+164,-0.054864712,Arable land,11.445880266,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,14.9,2023,Iraq,IRQ,Middle East & North Africa,Upper middle income
+163,-0.413875059,GDP per capita,5965.318350778,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,14.9,2023,Iraq,IRQ,Middle East & North Africa,Upper middle income
+159,-0.372155285,Cereal yield,2748.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,14.9,2023,Iraq,IRQ,Middle East & North Africa,Upper middle income
+161,0.631867318,Agricultural employment,8.360636911,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,14.9,2023,Iraq,IRQ,Middle East & North Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,3.106031214,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,14.9,2023,Iraq,IRQ,Middle East & North Africa,Upper middle income
+164,-0.054864712,Arable land,1.200039671,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Iceland,ISL,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,82201.290851808,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Iceland,ISL,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,2430.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Iceland,ISL,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,3.776731839,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Iceland,ISL,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,4.300545581,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Iceland,ISL,Europe & Central Asia,High income
+164,-0.054864712,Arable land,12.541589649,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Israel,ISR,Middle East & North Africa,High income
+163,-0.413875059,GDP per capita,52126.448928003,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Israel,ISR,Middle East & North Africa,High income
+159,-0.372155285,Cereal yield,2550.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Israel,ISR,Middle East & North Africa,High income
+161,0.631867318,Agricultural employment,0.812389287,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Israel,ISR,Middle East & North Africa,High income
+156,0.553311964,Agriculture GDP share,1.392285907,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Israel,ISR,Middle East & North Africa,High income
+164,-0.054864712,Arable land,23.956705668,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Italy,ITA,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,39279.699782164,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Italy,ITA,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,5059.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Italy,ITA,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,3.594375852,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Italy,ITA,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.859643175,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Italy,ITA,Europe & Central Asia,High income
+164,-0.054864712,Arable land,11.080332410,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,7.7,2023,Jamaica,JAM,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,7542.398558491,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,7.7,2023,Jamaica,JAM,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,1140.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,7.7,2023,Jamaica,JAM,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,14.550314140,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,7.7,2023,Jamaica,JAM,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,7.782558869,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,7.7,2023,Jamaica,JAM,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,2.297452531,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,14.3,2023,Jordan,JOR,Middle East & North Africa,Upper middle income
+163,-0.413875059,GDP per capita,4906.235430066,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,14.3,2023,Jordan,JOR,Middle East & North Africa,Upper middle income
+159,-0.372155285,Cereal yield,1733.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,14.3,2023,Jordan,JOR,Middle East & North Africa,Upper middle income
+161,0.631867318,Agricultural employment,3.278557723,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,14.3,2023,Jordan,JOR,Middle East & North Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,4.956295909,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,14.3,2023,Jordan,JOR,Middle East & North Africa,Upper middle income
+164,-0.054864712,Arable land,10.989998889,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Kazakhstan,KAZ,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,12879.427525797,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Kazakhstan,KAZ,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,1028.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Kazakhstan,KAZ,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,12.024842357,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Kazakhstan,KAZ,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,3.825003114,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Kazakhstan,KAZ,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,11.417506447,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,36.8,2023,Kenya,KEN,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,1942.588027562,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,36.8,2023,Kenya,KEN,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1757.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,36.8,2023,Kenya,KEN,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,47.155646078,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,36.8,2023,Kenya,KEN,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,21.452206090,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,36.8,2023,Kenya,KEN,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,6.706908238,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.1,2023,Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income
+163,-0.413875059,GDP per capita,2138.222102115,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.1,2023,Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income
+159,-0.372155285,Cereal yield,2798.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.1,2023,Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income
+161,0.631867318,Agricultural employment,16.770965570,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.1,2023,Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income
+156,0.553311964,Agriculture GDP share,9.492161082,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.1,2023,Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income
+164,-0.054864712,Arable land,23.340922842,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.2,2023,Cambodia,KHM,East Asia & Pacific,Lower middle income
+163,-0.413875059,GDP per capita,2429.748534528,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.2,2023,Cambodia,KHM,East Asia & Pacific,Lower middle income
+159,-0.372155285,Cereal yield,3722.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.2,2023,Cambodia,KHM,East Asia & Pacific,Lower middle income
+161,0.631867318,Agricultural employment,35.304617697,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.2,2023,Cambodia,KHM,East Asia & Pacific,Lower middle income
+156,0.553311964,Agriculture GDP share,17.078447246,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.2,2023,Cambodia,KHM,East Asia & Pacific,Lower middle income
+164,-0.054864712,Arable land,2.469135802,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,4.1,2023,Kiribati,KIR,East Asia & Pacific,Lower middle income
+163,-0.413875059,GDP per capita,2200.689186143,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,4.1,2023,Kiribati,KIR,East Asia & Pacific,Lower middle income
+156,0.553311964,Agriculture GDP share,26.985096016,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,4.1,2023,Kiribati,KIR,East Asia & Pacific,Lower middle income
+164,-0.054864712,Arable land,14.918032787,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,"Korea, Rep.",KOR,East Asia & Pacific,High income
+163,-0.413875059,GDP per capita,35674.095995632,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,"Korea, Rep.",KOR,East Asia & Pacific,High income
+159,-0.372155285,Cereal yield,6615.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,"Korea, Rep.",KOR,East Asia & Pacific,High income
+161,0.631867318,Agricultural employment,5.324328422,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,"Korea, Rep.",KOR,East Asia & Pacific,High income
+156,0.553311964,Agriculture GDP share,1.447738714,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,"Korea, Rep.",KOR,East Asia & Pacific,High income
+164,-0.054864712,Arable land,0.448933782,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Kuwait,KWT,Middle East & North Africa,High income
+163,-0.413875059,GDP per capita,34091.971481300,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Kuwait,KWT,Middle East & North Africa,High income
+159,-0.372155285,Cereal yield,14956.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Kuwait,KWT,Middle East & North Africa,High income
+161,0.631867318,Agricultural employment,1.950506318,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Kuwait,KWT,Middle East & North Africa,High income
+156,0.553311964,Agriculture GDP share,0.468514016,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Kuwait,KWT,Middle East & North Africa,High income
+164,-0.054864712,Arable land,13.119628543,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,8.7,2023,Lebanon,LBN,Middle East & North Africa,Lower middle income
+163,-0.413875059,GDP per capita,3477.724898427,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,8.7,2023,Lebanon,LBN,Middle East & North Africa,Lower middle income
+159,-0.372155285,Cereal yield,2415.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,8.7,2023,Lebanon,LBN,Middle East & North Africa,Lower middle income
+161,0.631867318,Agricultural employment,3.513000560,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,8.7,2023,Lebanon,LBN,Middle East & North Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,0.966455367,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,8.7,2023,Lebanon,LBN,Middle East & North Africa,Lower middle income
+164,-0.054864712,Arable land,5.191029900,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,35.5,2023,Liberia,LBR,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,799.194470230,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,35.5,2023,Liberia,LBR,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,1067.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,35.5,2023,Liberia,LBR,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,42.585616746,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,35.5,2023,Liberia,LBR,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,34.565002278,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,35.5,2023,Liberia,LBR,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,0.977528218,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,16.5,2023,Libya,LBY,Middle East & North Africa,Upper middle income
+163,-0.413875059,GDP per capita,6026.515187088,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,16.5,2023,Libya,LBY,Middle East & North Africa,Upper middle income
+159,-0.372155285,Cereal yield,672.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,16.5,2023,Libya,LBY,Middle East & North Africa,Upper middle income
+161,0.631867318,Agricultural employment,10.595829904,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,16.5,2023,Libya,LBY,Middle East & North Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,1.769277961,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,16.5,2023,Libya,LBY,Middle East & North Africa,Upper middle income
+164,-0.054864712,Arable land,22.179114129,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,7.4,2023,Sri Lanka,LKA,South Asia,Upper middle income
+163,-0.413875059,GDP per capita,3815.415317675,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,7.4,2023,Sri Lanka,LKA,South Asia,Upper middle income
+159,-0.372155285,Cereal yield,3804.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,7.4,2023,Sri Lanka,LKA,South Asia,Upper middle income
+161,0.631867318,Agricultural employment,26.456025466,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,7.4,2023,Sri Lanka,LKA,South Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,8.043121803,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,7.4,2023,Sri Lanka,LKA,South Asia,Upper middle income
+164,-0.054864712,Arable land,36.789137380,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Lithuania,LTU,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,27983.365825689,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Lithuania,LTU,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,4187.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Lithuania,LTU,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,5.059189830,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Lithuania,LTU,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.497200673,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Lithuania,LTU,Europe & Central Asia,High income
+164,-0.054864712,Arable land,23.820917785,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Luxembourg,LUX,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,133230.619178899,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Luxembourg,LUX,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,5539.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Luxembourg,LUX,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,0.946506467,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Luxembourg,LUX,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,0.187250953,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Luxembourg,LUX,Europe & Central Asia,High income
+164,-0.054864712,Arable land,21.854411056,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Latvia,LVA,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,22710.263754420,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Latvia,LVA,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,3557.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Latvia,LVA,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,5.835223212,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Latvia,LVA,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,3.933442794,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Latvia,LVA,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,67216.363111212,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,11.2,2023,"Macao SAR, China",MAC,East Asia & Pacific,High income
+161,0.631867318,Agricultural employment,0.389049698,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,11.2,2023,"Macao SAR, China",MAC,East Asia & Pacific,High income
+164,-0.054864712,Arable land,15.402311898,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,7,2023,Morocco,MAR,Middle East & North Africa,Lower middle income
+163,-0.413875059,GDP per capita,3813.726074219,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,7,2023,Morocco,MAR,Middle East & North Africa,Lower middle income
+159,-0.372155285,Cereal yield,1482.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,7,2023,Morocco,MAR,Middle East & North Africa,Lower middle income
+161,0.631867318,Agricultural employment,29.097156976,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,7,2023,Morocco,MAR,Middle East & North Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,11.131174384,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,7,2023,Morocco,MAR,Middle East & North Africa,Lower middle income
+164,-0.054864712,Arable land,56.817491649,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Moldova,MDA,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,6799.585946446,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Moldova,MDA,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,3434,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Moldova,MDA,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,51.123463744,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Moldova,MDA,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,7.084548485,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Moldova,MDA,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,5.156411138,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,39.5,2023,Madagascar,MDG,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,514.064076552,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,39.5,2023,Madagascar,MDG,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,2425.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,39.5,2023,Madagascar,MDG,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,69.891536120,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,39.5,2023,Madagascar,MDG,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,22.223237181,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,39.5,2023,Madagascar,MDG,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,10.300467913,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.7,2023,Mexico,MEX,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,13830.843848864,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.7,2023,Mexico,MEX,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,4262.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.7,2023,Mexico,MEX,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,11.964758756,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.7,2023,Mexico,MEX,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,3.845697586,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.7,2023,Mexico,MEX,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,16.494845361,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,North Macedonia,MKD,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,8674.358463275,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,North Macedonia,MKD,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,3408,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,North Macedonia,MKD,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,7.770773605,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,North Macedonia,MKD,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,6.230886698,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,North Macedonia,MKD,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,6.835820651,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,12.3,2023,Mali,MLI,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,1042.442234448,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,12.3,2023,Mali,MLI,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,1587.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,12.3,2023,Mali,MLI,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,63.845912163,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,12.3,2023,Mali,MLI,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,31.374785007,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,12.3,2023,Mali,MLI,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,22.8125,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Malta,MLT,Middle East & North Africa,High income
+163,-0.413875059,GDP per capita,40932.523877446,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Malta,MLT,Middle East & North Africa,High income
+161,0.631867318,Agricultural employment,1.110399242,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Malta,MLT,Middle East & North Africa,High income
+156,0.553311964,Agriculture GDP share,0.044444869,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Malta,MLT,Middle East & North Africa,High income
+164,-0.054864712,Arable land,16.865080362,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.4,2023,Myanmar,MMR,East Asia & Pacific,Lower middle income
+163,-0.413875059,GDP per capita,1233.196662093,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.4,2023,Myanmar,MMR,East Asia & Pacific,Lower middle income
+159,-0.372155285,Cereal yield,3795.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.4,2023,Myanmar,MMR,East Asia & Pacific,Lower middle income
+161,0.631867318,Agricultural employment,45.245396965,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.4,2023,Myanmar,MMR,East Asia & Pacific,Lower middle income
+156,0.553311964,Agriculture GDP share,22.722230973,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.4,2023,Myanmar,MMR,East Asia & Pacific,Lower middle income
+164,-0.054864712,Arable land,0.672862454,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Montenegro,MNE,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,12258.160047734,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Montenegro,MNE,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,3314.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Montenegro,MNE,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,4.459288474,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Montenegro,MNE,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,3.769243372,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Montenegro,MNE,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,0.733569879,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Mongolia,MNG,East Asia & Pacific,Upper middle income
+163,-0.413875059,GDP per capita,5838.631080839,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Mongolia,MNG,East Asia & Pacific,Upper middle income
+159,-0.372155285,Cereal yield,1295.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Mongolia,MNG,East Asia & Pacific,Upper middle income
+161,0.631867318,Agricultural employment,28.391681702,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Mongolia,MNG,East Asia & Pacific,Upper middle income
+156,0.553311964,Agriculture GDP share,9.920602813,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Mongolia,MNG,East Asia & Pacific,Upper middle income
+164,-0.054864712,Arable land,7.184821588,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,21.8,2023,Mozambique,MOZ,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,622.191133246,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,21.8,2023,Mozambique,MOZ,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,737.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,21.8,2023,Mozambique,MOZ,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,73.051175428,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,21.8,2023,Mozambique,MOZ,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,25.363819004,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,21.8,2023,Mozambique,MOZ,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,0.436596488,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,8.7,2023,Mauritania,MRT,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,2127.957628597,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,8.7,2023,Mauritania,MRT,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1817,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,8.7,2023,Mauritania,MRT,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,33.405115530,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,8.7,2023,Mauritania,MRT,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,19.161607651,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,8.7,2023,Mauritania,MRT,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,37.556334502,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,8.7,2023,Mauritius,MUS,Sub-Saharan Africa,Upper middle income
+163,-0.413875059,GDP per capita,11269.968446214,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,8.7,2023,Mauritius,MUS,Sub-Saharan Africa,Upper middle income
+159,-0.372155285,Cereal yield,11643.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,8.7,2023,Mauritius,MUS,Sub-Saharan Africa,Upper middle income
+161,0.631867318,Agricultural employment,5.071736964,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,8.7,2023,Mauritius,MUS,Sub-Saharan Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,4.012652863,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,8.7,2023,Mauritius,MUS,Sub-Saharan Africa,Upper middle income
+164,-0.054864712,Arable land,42.426813746,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,21.4,2023,Malawi,MWI,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,633.214767979,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,21.4,2023,Malawi,MWI,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,1856.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,21.4,2023,Malawi,MWI,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,65.299455168,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,21.4,2023,Malawi,MWI,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,28.869380409,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,21.4,2023,Malawi,MWI,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,2.387155684,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Malaysia,MYS,East Asia & Pacific,Upper middle income
+163,-0.413875059,GDP per capita,11386.039563653,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Malaysia,MYS,East Asia & Pacific,Upper middle income
+159,-0.372155285,Cereal yield,3523.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Malaysia,MYS,East Asia & Pacific,Upper middle income
+161,0.631867318,Agricultural employment,9.749666584,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Malaysia,MYS,East Asia & Pacific,Upper middle income
+156,0.553311964,Agriculture GDP share,7.765309321,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Malaysia,MYS,East Asia & Pacific,Upper middle income
+164,-0.054864712,Arable land,0.971711062,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,18.1,2023,Namibia,NAM,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,4225.991024181,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,18.1,2023,Namibia,NAM,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,451.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,18.1,2023,Namibia,NAM,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,22.942092640,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,18.1,2023,Namibia,NAM,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,7.607878687,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,18.1,2023,Namibia,NAM,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,0.326586433,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,4.9,2023,New Caledonia,NCL,East Asia & Pacific,High income
+163,-0.413875059,GDP per capita,33701.892332278,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,4.9,2023,New Caledonia,NCL,East Asia & Pacific,High income
+159,-0.372155285,Cereal yield,9789.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,4.9,2023,New Caledonia,NCL,East Asia & Pacific,High income
+161,0.631867318,Agricultural employment,1.809513957,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,4.9,2023,New Caledonia,NCL,East Asia & Pacific,High income
+164,-0.054864712,Arable land,13.973316492,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,12.9,2023,Niger,NER,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,647.930108510,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,12.9,2023,Niger,NER,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,488.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,12.9,2023,Niger,NER,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,74.190778575,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,12.9,2023,Niger,NER,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,43.988088956,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,12.9,2023,Niger,NER,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,40.484425267,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,19.9,2023,Nigeria,NGA,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,2138.763837188,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,19.9,2023,Nigeria,NGA,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1548.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,19.9,2023,Nigeria,NGA,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,34.704801310,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,19.9,2023,Nigeria,NGA,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,27.718291279,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,19.9,2023,Nigeria,NGA,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,29.967329967,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Netherlands,NLD,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,63515.603078002,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Netherlands,NLD,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,8079.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Netherlands,NLD,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,1.812735347,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Netherlands,NLD,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.751492430,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Netherlands,NLD,Europe & Central Asia,High income
+164,-0.054864712,Arable land,2.204408818,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Norway,NOR,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,90984.408714111,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Norway,NOR,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,2767.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Norway,NOR,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,2.395274566,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Norway,NOR,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.644165062,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Norway,NOR,Europe & Central Asia,High income
+164,-0.054864712,Arable land,12.583188001,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.3,2023,Nepal,NPL,South Asia,Lower middle income
+163,-0.413875059,GDP per capita,1382.383008954,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.3,2023,Nepal,NPL,South Asia,Lower middle income
+159,-0.372155285,Cereal yield,3344.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.3,2023,Nepal,NPL,South Asia,Lower middle income
+161,0.631867318,Agricultural employment,23.950697254,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.3,2023,Nepal,NPL,South Asia,Lower middle income
+156,0.553311964,Agriculture GDP share,21.298713112,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.3,2023,Nepal,NPL,South Asia,Lower middle income
+164,-0.054864712,Arable land,1.974858532,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,New Zealand,NZL,East Asia & Pacific,High income
+163,-0.413875059,GDP per capita,49302.341876493,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,New Zealand,NZL,East Asia & Pacific,High income
+159,-0.372155285,Cereal yield,8488.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,New Zealand,NZL,East Asia & Pacific,High income
+161,0.631867318,Agricultural employment,5.611350489,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,New Zealand,NZL,East Asia & Pacific,High income
+156,0.553311964,Agriculture GDP share,4.008527252,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,New Zealand,NZL,East Asia & Pacific,High income
+164,-0.054864712,Arable land,0.281518578,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.9,2023,Oman,OMN,Middle East & North Africa,High income
+163,-0.413875059,GDP per capita,21027.738457266,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.9,2023,Oman,OMN,Middle East & North Africa,High income
+159,-0.372155285,Cereal yield,29147,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.9,2023,Oman,OMN,Middle East & North Africa,High income
+161,0.631867318,Agricultural employment,6.143040558,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.9,2023,Oman,OMN,Middle East & North Africa,High income
+156,0.553311964,Agriculture GDP share,2.415598589,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.9,2023,Oman,OMN,Middle East & North Africa,High income
+164,-0.054864712,Arable land,39.253839768,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,16.5,2023,Pakistan,PAK,Middle East & North Africa,Lower middle income
+163,-0.413875059,GDP per capita,1360.324177584,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,16.5,2023,Pakistan,PAK,Middle East & North Africa,Lower middle income
+159,-0.372155285,Cereal yield,3634,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,16.5,2023,Pakistan,PAK,Middle East & North Africa,Lower middle income
+161,0.631867318,Agricultural employment,36.774039815,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,16.5,2023,Pakistan,PAK,Middle East & North Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,23.426703596,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,16.5,2023,Pakistan,PAK,Middle East & North Africa,Lower middle income
+164,-0.054864712,Arable land,7.616608250,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.7,2023,Panama,PAN,Latin America & Caribbean,High income
+163,-0.413875059,GDP per capita,18797.193389461,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.7,2023,Panama,PAN,Latin America & Caribbean,High income
+159,-0.372155285,Cereal yield,4476.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.7,2023,Panama,PAN,Latin America & Caribbean,High income
+161,0.631867318,Agricultural employment,14.707664396,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.7,2023,Panama,PAN,Latin America & Caribbean,High income
+156,0.553311964,Agriculture GDP share,2.496274908,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.7,2023,Panama,PAN,Latin America & Caribbean,High income
+164,-0.054864712,Arable land,3.061274219,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,6.9,2023,Peru,PER,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,7919.046348285,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,6.9,2023,Peru,PER,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,4797,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,6.9,2023,Peru,PER,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,23.966830863,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,6.9,2023,Peru,PER,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,7.223159554,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,6.9,2023,Peru,PER,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,18.747694268,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3,2023,Philippines,PHL,East Asia & Pacific,Upper middle income
+163,-0.413875059,GDP per capita,3804.082741317,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3,2023,Philippines,PHL,East Asia & Pacific,Upper middle income
+159,-0.372155285,Cereal yield,3869.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,3,2023,Philippines,PHL,East Asia & Pacific,Upper middle income
+161,0.631867318,Agricultural employment,22.037092013,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,3,2023,Philippines,PHL,East Asia & Pacific,Upper middle income
+156,0.553311964,Agriculture GDP share,9.400366529,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,3,2023,Philippines,PHL,East Asia & Pacific,Upper middle income
+164,-0.054864712,Arable land,0.728702027,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,28.7,2023,Papua New Guinea,PNG,East Asia & Pacific,Lower middle income
+163,-0.413875059,GDP per capita,2966.064550453,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,28.7,2023,Papua New Guinea,PNG,East Asia & Pacific,Lower middle income
+159,-0.372155285,Cereal yield,4787.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,28.7,2023,Papua New Guinea,PNG,East Asia & Pacific,Lower middle income
+161,0.631867318,Agricultural employment,38.078168349,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,28.7,2023,Papua New Guinea,PNG,East Asia & Pacific,Lower middle income
+156,0.553311964,Agriculture GDP share,16.959612273,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,28.7,2023,Papua New Guinea,PNG,East Asia & Pacific,Lower middle income
+164,-0.054864712,Arable land,36.575570575,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Poland,POL,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,22145.266064743,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Poland,POL,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,4894.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Poland,POL,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,8.486683566,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Poland,POL,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.765371095,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Poland,POL,Europe & Central Asia,High income
+164,-0.054864712,Arable land,10.122337499,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Portugal,PRT,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,27634.618313977,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Portugal,PRT,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,5520.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Portugal,PRT,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,3.107064163,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Portugal,PRT,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.137210694,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Portugal,PRT,Europe & Central Asia,High income
+164,-0.054864712,Arable land,11.517326885,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.2,2023,Paraguay,PRY,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,6303.264950173,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.2,2023,Paraguay,PRY,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,4482.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.2,2023,Paraguay,PRY,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,17.171417763,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.2,2023,Paraguay,PRY,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,11.705063947,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.2,2023,Paraguay,PRY,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,0.720253529,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3.8,2023,French Polynesia,PYF,East Asia & Pacific,High income
+163,-0.413875059,GDP per capita,21832.283179557,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3.8,2023,French Polynesia,PYF,East Asia & Pacific,High income
+161,0.631867318,Agricultural employment,2.067533151,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,3.8,2023,French Polynesia,PYF,East Asia & Pacific,High income
+164,-0.054864712,Arable land,36.539464534,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Romania,ROU,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,18244.418687632,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Romania,ROU,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,4020.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Romania,ROU,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,11.914744120,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Romania,ROU,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,3.324169099,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Romania,ROU,Europe & Central Asia,High income
+164,-0.054864712,Arable land,7.428098287,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Russian Federation,RUS,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,13986.995117188,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Russian Federation,RUS,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,3166.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Russian Federation,RUS,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,5.459268789,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Russian Federation,RUS,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,3.019393168,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Russian Federation,RUS,Europe & Central Asia,High income
+164,-0.054864712,Arable land,46.983015809,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,24.4,2023,Rwanda,RWA,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,1061.057881541,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,24.4,2023,Rwanda,RWA,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,1605.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,24.4,2023,Rwanda,RWA,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,51.869092379,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,24.4,2023,Rwanda,RWA,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,23.137305761,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,24.4,2023,Rwanda,RWA,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,1.595772879,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Saudi Arabia,SAU,Middle East & North Africa,High income
+163,-0.413875059,GDP per capita,36156.856250017,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Saudi Arabia,SAU,Middle East & North Africa,High income
+159,-0.372155285,Cereal yield,5121.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Saudi Arabia,SAU,Middle East & North Africa,High income
+161,0.631867318,Agricultural employment,2.741113693,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Saudi Arabia,SAU,Middle East & North Africa,High income
+156,0.553311964,Agriculture GDP share,2.457692453,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Saudi Arabia,SAU,Middle East & North Africa,High income
+164,-0.054864712,Arable land,19.893003688,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.1,2023,Senegal,SEN,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,1698.033873008,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.1,2023,Senegal,SEN,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,2192.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.1,2023,Senegal,SEN,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,31.464294765,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.1,2023,Senegal,SEN,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,17.411251214,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.1,2023,Senegal,SEN,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,0.821722044,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,20,2023,Solomon Islands,SLB,East Asia & Pacific,Lower middle income
+163,-0.413875059,GDP per capita,1882.643941480,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,20,2023,Solomon Islands,SLB,East Asia & Pacific,Lower middle income
+159,-0.372155285,Cereal yield,1900.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,20,2023,Solomon Islands,SLB,East Asia & Pacific,Lower middle income
+161,0.631867318,Agricultural employment,43.037947313,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,20,2023,Solomon Islands,SLB,East Asia & Pacific,Lower middle income
+156,0.553311964,Agriculture GDP share,30.525637708,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,20,2023,Solomon Islands,SLB,East Asia & Pacific,Lower middle income
+164,-0.054864712,Arable land,21.945137157,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,24.1,2023,Sierra Leone,SLE,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,758.329137302,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,24.1,2023,Sierra Leone,SLE,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,1469.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,24.1,2023,Sierra Leone,SLE,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,45.555997049,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,24.1,2023,Sierra Leone,SLE,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,29.052620242,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,24.1,2023,Sierra Leone,SLE,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,34.797297297,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,6.7,2023,El Salvador,SLV,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,5319.719526869,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,6.7,2023,El Salvador,SLV,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,2776.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,6.7,2023,El Salvador,SLV,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,14.230316794,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,6.7,2023,El Salvador,SLV,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,4.644838454,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,6.7,2023,El Salvador,SLV,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,1.753435139,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,53.2,2023,"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,596.885985136,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,53.2,2023,"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,503.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,53.2,2023,"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,30.526100179,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,53.2,2023,"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,30.954929242,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Serbia,SRB,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,12281.707946167,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Serbia,SRB,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,6105.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Serbia,SRB,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,18.453928174,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Serbia,SRB,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,3.786533961,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Serbia,SRB,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,3.939096577,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,22.3,2023,South Sudan,SSD,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,983.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,22.3,2023,South Sudan,SSD,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,63.760503161,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,22.3,2023,South Sudan,SSD,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,4.166666667,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,17.4,2023,Sao Tome and Principe,STP,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,2990.660614354,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,17.4,2023,Sao Tome and Principe,STP,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,2003.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,17.4,2023,Sao Tome and Principe,STP,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,12.480668619,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,17.4,2023,Sao Tome and Principe,STP,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,13.451186398,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,17.4,2023,Sao Tome and Principe,STP,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,0.329984354,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,9.7,2023,Suriname,SUR,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,5521.976021226,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,9.7,2023,Suriname,SUR,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,4078.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,9.7,2023,Suriname,SUR,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,7.209127654,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,9.7,2023,Suriname,SUR,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,7.161642400,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,9.7,2023,Suriname,SUR,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,27.183860233,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3.1,2023,Slovak Republic,SVK,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,24614.873464279,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3.1,2023,Slovak Republic,SVK,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,6201.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,3.1,2023,Slovak Republic,SVK,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,3.123532605,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,3.1,2023,Slovak Republic,SVK,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,2.125701535,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,3.1,2023,Slovak Republic,SVK,Europe & Central Asia,High income
+164,-0.054864712,Arable land,8.884750056,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Slovenia,SVN,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,32660.475358135,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Slovenia,SVN,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,6287.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Slovenia,SVN,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,4.024233093,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Slovenia,SVN,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.531970144,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Slovenia,SVN,Europe & Central Asia,High income
+164,-0.054864712,Arable land,6.202273676,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Sweden,SWE,Europe & Central Asia,High income
+163,-0.413875059,GDP per capita,54950.283472562,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Sweden,SWE,Europe & Central Asia,High income
+159,-0.372155285,Cereal yield,4456.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Sweden,SWE,Europe & Central Asia,High income
+161,0.631867318,Agricultural employment,1.768822942,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Sweden,SWE,Europe & Central Asia,High income
+156,0.553311964,Agriculture GDP share,1.282282307,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Sweden,SWE,Europe & Central Asia,High income
+164,-0.054864712,Arable land,10.290697674,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,14.7,2023,Eswatini,SWZ,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,3755.521112325,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,14.7,2023,Eswatini,SWZ,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1227.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,14.7,2023,Eswatini,SWZ,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,15.245954408,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,14.7,2023,Eswatini,SWZ,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,6.631008790,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,14.7,2023,Eswatini,SWZ,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,0.326086957,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Seychelles,SYC,Sub-Saharan Africa,High income
+163,-0.413875059,GDP per capita,18130.529713555,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Seychelles,SYC,Sub-Saharan Africa,High income
+156,0.553311964,Agriculture GDP share,2.514653921,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Seychelles,SYC,Sub-Saharan Africa,High income
+164,-0.054864712,Arable land,23.961226379,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,39,2023,Syrian Arab Republic,SYR,Middle East & North Africa,Low income
+159,-0.372155285,Cereal yield,1814.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,39,2023,Syrian Arab Republic,SYR,Middle East & North Africa,Low income
+161,0.631867318,Agricultural employment,16.569276823,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,39,2023,Syrian Arab Republic,SYR,Middle East & North Africa,Low income
+164,-0.054864712,Arable land,4.209021601,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,32,2023,Chad,TCD,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,949.991054236,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,32,2023,Chad,TCD,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,819.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,32,2023,Chad,TCD,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,71.928433911,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,32,2023,Chad,TCD,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,35.191694251,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,32,2023,Chad,TCD,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,48.722191579,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,9.1,2023,Togo,TGO,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,1182.329514367,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,9.1,2023,Togo,TGO,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1173.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,9.1,2023,Togo,TGO,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,38.805696722,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,9.1,2023,Togo,TGO,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,20.772822685,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,9.1,2023,Togo,TGO,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,30.995321889,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,4.6,2023,Thailand,THA,East Asia & Pacific,Upper middle income
+163,-0.413875059,GDP per capita,7210.541308327,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,4.6,2023,Thailand,THA,East Asia & Pacific,Upper middle income
+159,-0.372155285,Cereal yield,3071.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,4.6,2023,Thailand,THA,East Asia & Pacific,Upper middle income
+161,0.631867318,Agricultural employment,30.220383347,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,4.6,2023,Thailand,THA,East Asia & Pacific,Upper middle income
+156,0.553311964,Agriculture GDP share,8.555150038,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,4.6,2023,Thailand,THA,East Asia & Pacific,Upper middle income
+164,-0.054864712,Arable land,6.084011816,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,8.4,2023,Tajikistan,TJK,Europe & Central Asia,Lower middle income
+163,-0.413875059,GDP per capita,1178.479900602,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,8.4,2023,Tajikistan,TJK,Europe & Central Asia,Lower middle income
+159,-0.372155285,Cereal yield,3732.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,8.4,2023,Tajikistan,TJK,Europe & Central Asia,Lower middle income
+161,0.631867318,Agricultural employment,45.062506555,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,8.4,2023,Tajikistan,TJK,Europe & Central Asia,Lower middle income
+156,0.553311964,Agriculture GDP share,22.858862107,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,8.4,2023,Tajikistan,TJK,Europe & Central Asia,Lower middle income
+164,-0.054864712,Arable land,3.386758028,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,4.3,2023,Turkmenistan,TKM,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,5298.464219493,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,4.3,2023,Turkmenistan,TKM,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,1834.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,4.3,2023,Turkmenistan,TKM,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,22.263902583,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,4.3,2023,Turkmenistan,TKM,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,11.769262744,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,4.3,2023,Turkmenistan,TKM,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,7.498318763,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,18.7,2023,Timor-Leste,TLS,East Asia & Pacific,Lower middle income
+163,-0.413875059,GDP per capita,1502.411495890,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,18.7,2023,Timor-Leste,TLS,East Asia & Pacific,Lower middle income
+159,-0.372155285,Cereal yield,2129.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,18.7,2023,Timor-Leste,TLS,East Asia & Pacific,Lower middle income
+161,0.631867318,Agricultural employment,48.387183242,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,18.7,2023,Timor-Leste,TLS,East Asia & Pacific,Lower middle income
+156,0.553311964,Agriculture GDP share,17.179812241,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,18.7,2023,Timor-Leste,TLS,East Asia & Pacific,Lower middle income
+164,-0.054864712,Arable land,4.873294347,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,11.2,2023,Trinidad and Tobago,TTO,Latin America & Caribbean,High income
+163,-0.413875059,GDP per capita,18308.453629858,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,11.2,2023,Trinidad and Tobago,TTO,Latin America & Caribbean,High income
+159,-0.372155285,Cereal yield,1600.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,11.2,2023,Trinidad and Tobago,TTO,Latin America & Caribbean,High income
+161,0.631867318,Agricultural employment,4.623601668,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,11.2,2023,Trinidad and Tobago,TTO,Latin America & Caribbean,High income
+156,0.553311964,Agriculture GDP share,0.835855107,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,11.2,2023,Trinidad and Tobago,TTO,Latin America & Caribbean,High income
+164,-0.054864712,Arable land,18.224124614,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3,2023,Tunisia,TUN,Middle East & North Africa,Lower middle income
+163,-0.413875059,GDP per capita,3951.116833769,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3,2023,Tunisia,TUN,Middle East & North Africa,Lower middle income
+159,-0.372155285,Cereal yield,1300.5,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,3,2023,Tunisia,TUN,Middle East & North Africa,Lower middle income
+161,0.631867318,Agricultural employment,12.847712764,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,3,2023,Tunisia,TUN,Middle East & North Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,9.473679290,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,3,2023,Tunisia,TUN,Middle East & North Africa,Lower middle income
+164,-0.054864712,Arable land,26.346426205,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Turkiye,TUR,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,13375.094728286,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Turkiye,TUR,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,3659.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Turkiye,TUR,Europe & Central Asia,Upper middle income
+161,0.631867318,Agricultural employment,14.642686870,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Turkiye,TUR,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,6.389845978,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Turkiye,TUR,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,15.243282908,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,20.2,2023,Tanzania,TZA,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,1224.002197266,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,20.2,2023,Tanzania,TZA,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,1961.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,20.2,2023,Tanzania,TZA,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,65.161640981,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,20.2,2023,Tanzania,TZA,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,23.687147378,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,20.2,2023,Tanzania,TZA,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,34.410532615,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,22,2023,Uganda,UGA,Sub-Saharan Africa,Low income
+163,-0.413875059,GDP per capita,1002.309139171,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,22,2023,Uganda,UGA,Sub-Saharan Africa,Low income
+159,-0.372155285,Cereal yield,1958.2,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,22,2023,Uganda,UGA,Sub-Saharan Africa,Low income
+161,0.631867318,Agricultural employment,65.892750652,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,22,2023,Uganda,UGA,Sub-Saharan Africa,Low income
+156,0.553311964,Agriculture GDP share,24.089574690,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,22,2023,Uganda,UGA,Sub-Saharan Africa,Low income
+164,-0.054864712,Arable land,56.824301001,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,6.9,2023,Ukraine,UKR,Europe & Central Asia,Upper middle income
+163,-0.413875059,GDP per capita,5139.598144531,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,6.9,2023,Ukraine,UKR,Europe & Central Asia,Upper middle income
+159,-0.372155285,Cereal yield,5578.1,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,6.9,2023,Ukraine,UKR,Europe & Central Asia,Upper middle income
+156,0.553311964,Agriculture GDP share,7.551945463,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,6.9,2023,Ukraine,UKR,Europe & Central Asia,Upper middle income
+164,-0.054864712,Arable land,12.567706548,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Uruguay,URY,Latin America & Caribbean,High income
+163,-0.413875059,GDP per capita,23378.639973352,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Uruguay,URY,Latin America & Caribbean,High income
+159,-0.372155285,Cereal yield,4593.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Uruguay,URY,Latin America & Caribbean,High income
+161,0.631867318,Agricultural employment,8.566408586,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Uruguay,URY,Latin America & Caribbean,High income
+156,0.553311964,Agriculture GDP share,6.014136121,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Uruguay,URY,Latin America & Caribbean,High income
+164,-0.054864712,Arable land,16.568991595,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,United States,USA,North America,High income
+163,-0.413875059,GDP per capita,82586.784770789,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,United States,USA,North America,High income
+159,-0.372155285,Cereal yield,8330,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,United States,USA,North America,High income
+161,0.631867318,Agricultural employment,1.569609519,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,United States,USA,North America,High income
+164,-0.054864712,Arable land,9.143311018,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,2.5,2023,Uzbekistan,UZB,Europe & Central Asia,Lower middle income
+163,-0.413875059,GDP per capita,3015.977050695,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,2.5,2023,Uzbekistan,UZB,Europe & Central Asia,Lower middle income
+159,-0.372155285,Cereal yield,5343.6,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,2.5,2023,Uzbekistan,UZB,Europe & Central Asia,Lower middle income
+161,0.631867318,Agricultural employment,26.127917623,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,2.5,2023,Uzbekistan,UZB,Europe & Central Asia,Lower middle income
+156,0.553311964,Agriculture GDP share,19.662207998,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,2.5,2023,Uzbekistan,UZB,Europe & Central Asia,Lower middle income
+164,-0.054864712,Arable land,5.128205128,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,6.1,2023,St. Vincent and the Grenadines,VCT,Latin America & Caribbean,Upper middle income
+163,-0.413875059,GDP per capita,10582.365672523,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,6.1,2023,St. Vincent and the Grenadines,VCT,Latin America & Caribbean,Upper middle income
+159,-0.372155285,Cereal yield,14066.7,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,6.1,2023,St. Vincent and the Grenadines,VCT,Latin America & Caribbean,Upper middle income
+161,0.631867318,Agricultural employment,9.624914753,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,6.1,2023,St. Vincent and the Grenadines,VCT,Latin America & Caribbean,Upper middle income
+156,0.553311964,Agriculture GDP share,4.200632806,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,6.1,2023,St. Vincent and the Grenadines,VCT,Latin America & Caribbean,Upper middle income
+164,-0.054864712,Arable land,2.947678703,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.9,2023,"Venezuela, RB",VEN,Latin America & Caribbean,Lower middle income
+163,-0.413875059,GDP per capita,3617.470383965,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.9,2023,"Venezuela, RB",VEN,Latin America & Caribbean,Lower middle income
+159,-0.372155285,Cereal yield,4079.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.9,2023,"Venezuela, RB",VEN,Latin America & Caribbean,Lower middle income
+161,0.631867318,Agricultural employment,9.180922027,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.9,2023,"Venezuela, RB",VEN,Latin America & Caribbean,Lower middle income
+164,-0.054864712,Arable land,21.467317957,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,5.3,2023,Viet Nam,VNM,East Asia & Pacific,Upper middle income
+163,-0.413875059,GDP per capita,4322.825722616,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,5.3,2023,Viet Nam,VNM,East Asia & Pacific,Upper middle income
+159,-0.372155285,Cereal yield,5995.3,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,5.3,2023,Viet Nam,VNM,East Asia & Pacific,Upper middle income
+161,0.631867318,Agricultural employment,26.982705629,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,5.3,2023,Viet Nam,VNM,East Asia & Pacific,Upper middle income
+156,0.553311964,Agriculture GDP share,11.871326643,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,5.3,2023,Viet Nam,VNM,East Asia & Pacific,Upper middle income
+164,-0.054864712,Arable land,1.640689089,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,7.2,2023,Vanuatu,VUT,East Asia & Pacific,Lower middle income
+163,-0.413875059,GDP per capita,3708.189424113,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,7.2,2023,Vanuatu,VUT,East Asia & Pacific,Lower middle income
+159,-0.372155285,Cereal yield,632.4,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,7.2,2023,Vanuatu,VUT,East Asia & Pacific,Lower middle income
+161,0.631867318,Agricultural employment,44.628667272,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,7.2,2023,Vanuatu,VUT,East Asia & Pacific,Lower middle income
+156,0.553311964,Agriculture GDP share,25.542318509,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,7.2,2023,Vanuatu,VUT,East Asia & Pacific,Lower middle income
+164,-0.054864712,Arable land,3.852517986,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,3.6,2023,Samoa,WSM,East Asia & Pacific,Upper middle income
+163,-0.413875059,GDP per capita,4822.740846500,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,3.6,2023,Samoa,WSM,East Asia & Pacific,Upper middle income
+161,0.631867318,Agricultural employment,29.187641351,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,3.6,2023,Samoa,WSM,East Asia & Pacific,Upper middle income
+156,0.553311964,Agriculture GDP share,9.854085170,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,3.6,2023,Samoa,WSM,East Asia & Pacific,Upper middle income
+164,-0.054864712,Arable land,9.892093744,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,10,2023,South Africa,ZAF,Sub-Saharan Africa,Upper middle income
+163,-0.413875059,GDP per capita,6034.272089647,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,10,2023,South Africa,ZAF,Sub-Saharan Africa,Upper middle income
+159,-0.372155285,Cereal yield,5703,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,10,2023,South Africa,ZAF,Sub-Saharan Africa,Upper middle income
+161,0.631867318,Agricultural employment,5.497329485,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,10,2023,South Africa,ZAF,Sub-Saharan Africa,Upper middle income
+156,0.553311964,Agriculture GDP share,2.535171123,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,10,2023,South Africa,ZAF,Sub-Saharan Africa,Upper middle income
+164,-0.054864712,Arable land,5.111717941,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,37.2,2023,Zambia,ZMB,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,1330.727805767,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,37.2,2023,Zambia,ZMB,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,2343.8,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,37.2,2023,Zambia,ZMB,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,55.968833819,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,37.2,2023,Zambia,ZMB,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,2.230120343,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,37.2,2023,Zambia,ZMB,Sub-Saharan Africa,Lower middle income
+164,-0.054864712,Arable land,10.392678558,AG.LND.ARBL.ZS,Arable land (% of land area),% of land area,1,19.7,2023,Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income
+163,-0.413875059,GDP per capita,2195.225020102,NY.GDP.PCAP.CD,GDP per capita (current US$),current US$,2,19.7,2023,Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income
+159,-0.372155285,Cereal yield,743.9,AG.YLD.CREL.KG,Cereal yield (kg per hectare),kg per hectare,3,19.7,2023,Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income
+161,0.631867318,Agricultural employment,55.449432100,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment),% of total employment,4,19.7,2023,Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income
+156,0.553311964,Agriculture GDP share,11.494869401,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing value added (% of GDP)",% of GDP,5,19.7,2023,Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income

@@ -1,0 +1,22 @@
+﻿Indicator 2,Indicator 1 Order,Indicator 2 Order,Paired Economies,Pearson r,Indicator 1
+Arable land,6,1,168,-0.074460753,Undernourishment
+Arable land,3,1,164,0.016966517,Cereal yield
+Cereal yield,4,3,163,-0.460326408,Agricultural employment
+Agriculture GDP share,5,5,165,1,Agriculture GDP share
+Agricultural employment,6,4,166,0.679122362,Undernourishment
+GDP per capita,4,2,164,-0.600488079,Agricultural employment
+GDP per capita,2,2,167,1,GDP per capita
+Cereal yield,6,3,164,-0.407912469,Undernourishment
+GDP per capita,5,2,165,-0.547477271,Agriculture GDP share
+GDP per capita,6,2,167,-0.443710794,Undernourishment
+Arable land,5,1,165,0.039773493,Agriculture GDP share
+Agricultural employment,5,4,162,0.831107881,Agriculture GDP share
+Arable land,2,1,166,-0.004133268,GDP per capita
+Cereal yield,5,3,161,-0.412298210,Agriculture GDP share
+Cereal yield,3,3,164,1,Cereal yield
+GDP per capita,3,2,162,0.464068156,Cereal yield
+Arable land,4,1,165,0.056371301,Agricultural employment
+Agricultural employment,4,4,166,1,Agricultural employment
+Agriculture GDP share,6,5,165,0.616455790,Undernourishment
+Undernourishment,6,6,169,1,Undernourishment
+Arable land,1,1,168,1,Arable land
